@@ -1,0 +1,10 @@
+#:schema https://longshot.magicbean.dev/schemas/mod.schema.json
+id = "edgemasterfr/free-fly"
+name = "Free Fly"
+version = "1.35.0"
+author = "EdgemasterFR"
+description = "Hold the top button (Y on an Xbox pad, X on a Nintendo pad) and Link takes off and climbs. Release to glide, hold jump to dive, press the top button again to climb back. The left stick steers. No limit."
+longDescription = "README.md"
+license = "MIT"
+sourceCode = "https://github.com/EdgemasterFR/free-fly"
+permissions = ["exefs"]
