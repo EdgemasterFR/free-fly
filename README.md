@@ -1,5 +1,7 @@
 # Free Fly
 
+> **Versions 1.36 and later are published as packages** in [longshot-packages](https://github.com/EdgemasterFR/longshot-packages/releases). This repository holds version 1.35.0.
+
 Link can fly, anywhere, with no limit.
 
 ## Controls
